@@ -1,6 +1,6 @@
 # tmux-config
 
-My tmux configuration for macOS. It uses no plugins and has a Catppuccin Mocha colour scheme.
+My tmux configuration for macOS. It uses no plugins and has a Modus Vivendi colour scheme (pure black), matching kitty and Neovim.
 
 ## Install
 

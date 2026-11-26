@@ -69,6 +69,9 @@ Mouse support is on: scroll to enter copy mode, drag to select, click to focus p
 | prefix `:` | tmux command prompt |
 | prefix `?` | List all key bindings |
 | `Ctrl+j Ctrl+j` | Send a literal `Ctrl+j` to the program |
+| `Cmd+F` (outside Neovim) | Search the pane's scrollback (`n` / `N` for next / previous, `q` to exit) |
+
+VS Code-style Cmd keys (`Cmd+P`, `Cmd+S`, `Cmd+Z`, `Cmd+W`, …) reach Neovim panes only. kitty sends them as `Ctrl+Shift+F1`–`F12` / `Ctrl+Alt+F1`–`F4`, and tmux drops them in other panes. Inside tmux, `Cmd+W` closes a file tab in Neovim and does nothing elsewhere; it no longer closes the kitty window. See the Neovim keybindings for the full list.
 
 ## Terminal notes
 
